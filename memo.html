@@ -11,6 +11,9 @@
 <link rel="stylesheet" href="style.css">
 <style>
 .memo-page .article-hero h1{margin-bottom:0}
+.memo-page .memo-intro{max-width:1000px;margin:24px 0 0}
+.memo-page .memo-intro span{display:block}
+@media print{.memo-page .memo-intro{display:none!important}}
 .memo-page .memo-document{max-width:850px;margin:0 auto;background:#fffdf9b8;border:1px solid #a76e8b45;padding:clamp(24px,5vw,62px)}
 .memo-page .memo-meta{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:12px 20px;margin:0 0 36px;padding-bottom:28px;border-bottom:1px solid #985b7b55;color:#4d3045}
 .memo-page .memo-meta dt{font-weight:700;color:#451d3d}
@@ -25,7 +28,7 @@
 <body class="research-project memo-page">
 <header><div class="wrap topbar"><a class="brand" href="index.html">SR <span aria-hidden="true">✦</span></a><nav class="nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About Me</a><a href="skills.html">Skills &amp; Strengths</a><a href="works.html" aria-current="page">My Works</a><a href="focus.html">My Focus</a><a href="more.html#contact">Contact</a></nav></div></header>
 <main>
-<section class="article-hero"><div class="wrap"><span class="eyebrow">PH 320 · Applied Biostatistics in Public Health</span><h1>Memorandum</h1></div></section>
+<section class="article-hero"><div class="wrap"><span class="eyebrow">PH 320 · Applied Biostatistics in Public Health</span><h1>Memorandum</h1><p class="article-intro memo-intro"><span>A pilot survey examining employment, sleep and mental well-being among York College students.</span><span>Findings, limitations and recommendations for the York College Counseling Center.</span></p></div></section>
 <section class="content"><div class="wrap">
 <article class="article-body memo-document" aria-label="Memorandum to York College Counseling Center">
 <dl class="memo-meta">
